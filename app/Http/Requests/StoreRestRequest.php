@@ -27,7 +27,6 @@ class StoreRestRequest extends FormRequest
         return [
             'foodName' => ['required','string','max:255'],
             'price' => ['required','numeric','min:1'],
-            'quantity' => ['sometimes',Rule::enum(availabilityStatus::class)],
             //
         ];
     }

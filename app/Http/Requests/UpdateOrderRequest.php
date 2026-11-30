@@ -23,7 +23,7 @@ class UpdateOrderRequest extends FormRequest
     {
         return [
             //For UpdateOrders
-            'rest_id' => ['sometimes','required','integer','exists:rest,id'],
+            'rest_id' => ['sometimes','required','integer','exists:rests,id'],
             'karbars_id' => ['sometimes','required','integer','exists:karbars,id'],
         ];
     }

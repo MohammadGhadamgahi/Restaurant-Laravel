@@ -27,7 +27,6 @@ class UpdateRestRequest extends FormRequest
             //Request Validation For UpdateRest
             'foodName' => ['sometimes','required','string','max:255'],
             'price' => ['sometimes','required','numeric','min:1'],
-            'quantity' => ['sometimes',Rule::enum(availabilityStatus::class)],
         ];
     }
 }

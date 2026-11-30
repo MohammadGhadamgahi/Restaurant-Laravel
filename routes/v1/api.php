@@ -34,7 +34,7 @@ Route::post('/karbars',[KarbarsController::class, 'store']);
 Route::put('/karbars/{id}',[KarbarsController::class, 'update']);
 Route::delete('/karbars/{id}',[KarbarsController::class, 'destroy']);
 //Restaurent OrdersList
-Route::get('/orders',[OrdersController::class, 'show']);
+Route::get('/orders/{id}',[OrdersController::class, 'show']);
 Route::post('/orders',[OrdersController::class, 'store']);
 Route::put('/orders/{id}',[OrdersController::class, 'update']);
 Route::delete('/orders/{id}',[OrdersController::class, 'destroy']);

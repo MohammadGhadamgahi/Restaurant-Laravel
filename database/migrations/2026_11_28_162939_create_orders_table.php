@@ -13,8 +13,8 @@ return new class extends Migration
     {
         Schema::create('orders', function (Blueprint $table) {
             $table->id();
-            $table->string('karbars_id');
-            $table->string('rest_id');
+            $table->foreignId('karbars_id')->constrained('karbars');
+            $table->foreignId('rest_id')->constrained('rests');
             $table->timestamps();
         });
     }

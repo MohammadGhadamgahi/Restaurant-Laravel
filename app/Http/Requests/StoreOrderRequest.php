@@ -23,7 +23,7 @@ class StoreOrderRequest extends FormRequest
     {
         return [
             //For StoreOrders
-            'rest_id' => ['required','integer','exists:rest,id'],
+            'rest_id' => ['required','integer','exists:rests,id'],
             'karbars_id' => ['required','integer','exists:karbars,id'],
         ];
     }
